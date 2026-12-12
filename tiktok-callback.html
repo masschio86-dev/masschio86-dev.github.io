@@ -1,0 +1,12 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Connecting… – Channel Stats Hub</title><link rel="stylesheet" href="style.css"></head>
+<body><main>
+<h1>Connecting your account…</h1>
+<p class="m">You will be taken back to the dashboard in a moment.</p>
+<script>
+  // Forwards TikTok's ?code=…&state=… to the Channel Stats Hub dashboard
+  var DASHBOARD = 'https://script.google.com/macros/s/AKfycbwxERZxD6qTEfj8WbML9kMQ0SC7-vETD55Zfg-E5V1GNJaGQwDS9upIFTtj2g2w8wZh/exec';
+  location.replace(DASHBOARD + location.search);
+</script>
+</main></body></html>
